@@ -1,0 +1,12 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+flask==3.0.3
+SQLAlchemy==2.0.34
+pydantic==2.8.2
+pydantic[email]
+python-dotenv
+psycopg[binary]==3.2.1
+PyMySQL==1.1.1
+pyodbc==5.1.0
+cryptography==42.0.8
+python-multipart
