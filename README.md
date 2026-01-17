@@ -11,13 +11,27 @@ This is a complete, working mini-project that uses SQLite + SQLAlchemy as the sh
 ## Project structure
 
 ```pgsql
-backend-server/
+backend-framework/
+├─ cert_store/
+  ├─ clients/
+  ├─ issued/
+  ├─ allowed_certs.json
+├─ frontend-sdk/
+  ├─ apiClient.js
+  ├─ certUtils.js
+├─ .env
 ├─ requirements.txt
 ├─ database.py
 ├─ models.py
 ├─ schemas.py
 ├─ seed_db.py
+├─ generate_pfx_certs.py
+├─ errors_fastapi.py
+├─ errors_flask.py
+├─ auth.py
+├─ fastapi_middleware.py
 ├─ fastapi_app.py
+├─ flask_middleware.py
 └─ flask_app.py
 ```
 
